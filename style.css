@@ -1,0 +1,4 @@
+body { background-color: #344f69; }
+.calc-card { max-width: 360px; border-radius: .75rem; }
+.display { font-size: 2rem; min-height: 3rem; text-align: right; padding: .5rem; background: #857ece; border: 1px solid #2b4a69; border-radius: .5rem; margin-bottom: 1rem; }
+.btn-calc { padding: 1rem; font-size: 1.2rem; }
